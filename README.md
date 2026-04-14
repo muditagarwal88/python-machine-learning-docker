@@ -1,5 +1,10 @@
 # 🚨 DEPRECATION WARNING 🚨
 
+## What's different in this fork
+
+
+
+
 I'm currently not using this Docker image and I'm currently not having time to maintain it. Some of the source code might be useful for you, but I suspect the installation of each of the components might have varied a bit through time, so you might be better off creating a new `Dockerfile` from scratch.
 
 
